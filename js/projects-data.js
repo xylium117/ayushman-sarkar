@@ -276,5 +276,57 @@ window.PROJECTS_DATA = [
       demo: "https://github.com/xylium117/hattrk/wiki",
       github: "https://github.com/xylium117/hattrk"
     }
+  },
+  {
+  id: "quanteon",
+  title: "Quanteon",
+  tagline: "Dual-stack Rust and TypeScript quantitative computing, Monte Carlo simulation, portfolio optimization, market data fabric, and event-driven backtesting platform",
+  category: "systems",
+  categoryLabel: "Quantitative Finance & Scientific Computing",
+  image: "assets/images/project_quanteon.png",
+  featured: true,
+  stats: {
+    resolution: "22 Distributions · QMC · Reverse AAD",
+    sensors: "7 Market Data Providers · L2 Order Book",
+    model: "quantcore · qdata · qallocation · qexec · qalibrate · qvizz · qnt · @quanteon/*"
+  },
+  tags: [
+    "Rust",
+    "TypeScript",
+    "Monte Carlo Simulation",
+    "Quasi-Monte Carlo",
+    "Automatic Differentiation",
+    "Portfolio Optimization",
+    "Event-Driven Backtesting",
+    "WebGPU",
+    "WebAssembly",
+    "Data Visualization"
+  ],
+  overview: "A dual-stack Rust and TypeScript quantitative computing platform spanning stochastic simulation, statistical inference, portfolio allocation, market data engineering, and event-driven backtesting. The core mathematical engine implements 22 probability distributions, low-discrepancy Quasi-Monte Carlo sequences, variance reduction, SDE solvers, reverse-mode Adjoint Algorithmic Differentiation (AAD), and coherent tail risk metrics. A 6-tier portfolio optimizer, bitemporal market data fabric across 7 providers, L2 microstructure backtester with Almgren–Chriss market impact and CPCV, unified Rust CLI (qnt), and 14-module Neon Glassmorphic web studio are backed by automated Criterion and ECharts benchmark telemetry.",
+  highlights: [
+    "Implemented 22 continuous and discrete probability distributions with strict parameter validation across both Rust (quantcore) and TypeScript (@quanteon/core).",
+    "Built Quasi-Monte Carlo sequences (Sobol, Halton, Faure with Owen scrambling), stratified/Neyman allocation, control variates, and cross-entropy importance sampling.",
+    "Engineered SDE solvers (GBM, Heston, CIR, Broadie–Kaya exact simulation), reverse-mode Adjoint Algorithmic Differentiation (AAD) for Greeks, and Pathwise / Likelihood-Ratio sensitivities.",
+    "Architected a 6-tier portfolio optimization engine covering mean-variance KKT, distributionally robust optimization (DRO), Hierarchical Risk Parity (HRP), graph allocation, deep learning, and MPC.",
+    "Built a bitemporal market data fabric (qdata / @quanteon/data) integrating 7 providers, Brownlees–Gallo microstructure cleaning, Lee–Ready trade classification, and Parquet/DuckDB/Memory storage.",
+    "Developed an event-driven backtesting engine (qexec / @quanteon/backtest) with min-heap scheduling, L2 order book simulation, Almgren–Chriss market impact, and Combinatorial Purged Cross-Validation (CPCV).",
+    "Created qnt, a unified Rust CLI linking all workspace crates, alongside qvizz (SVG, Plotly, WASM, and Python bindings) and a 14-module interactive web workbench (@quanteon/app).",
+    "Published a GitHub Pages Documentation Portal featuring TypeScript scientific specs (KaTeX + Mermaid), Rust API docs (rustdoc), and an interactive ECharts Benchmarks dashboard with Tukey boxplots, outlier scatter, 95% CIs, and log–log scaling curves."
+  ],
+  metrics: [
+    { label: "Codebase Scale", value: "421 Source Files", detail: "257 Rust (.rs) + 164 TypeScript (.ts/.tsx) files across a unified dual-stack workspace" },
+    { label: "Verified Test Suite", value: "658+ Tests", detail: "408 quantcore + 250 @quanteon/core unit tests plus parity, fabric, microstructure, and CLI E2E suites" },
+    { label: "Workspace Footprint", value: "7 Rust + 7 TS", detail: "7 Cargo crates (quantcore, qdata, qallocation, qexec, qalibrate, qvizz, qnt) and 7 @quanteon/* packages" },
+    { label: "Distribution Engine", value: "22 Distributions", detail: "14 continuous & 8 discrete distributions with analytical moments, tail bounds, and exact samplers" },
+    { label: "Compute Backends", value: "3 Execution Tiers", detail: "Rayon multi-threaded CPU, WASM SIMD, and WGSL WebGPU compute shaders with transparent fallback" },
+    { label: "Portfolio Architecture", value: "6 Solver Tiers", detail: "KKT mean-variance, distributionally robust (DRO), HRP, graph allocation, deep learning, and MPC" },
+    { label: "Data & Storage Fabric", value: "7 Providers · 3 Stores", detail: "Bitemporal zero-lookahead ingestion across Memory, Parquet, and DuckDB OLAP backends" },
+    { label: "Execution & Validation", value: "7 Fill Models · CPCV", detail: "Min-heap L2 order book simulation, Almgren–Chriss market impact, and purged cross-validation" },
+    { label: "Benchmark Telemetry", value: "8 Rust + 19 TS", detail: "Automated Criterion & Node suites publishing Tukey boxplots, 95% CIs, and scaling curves" }
+  ],
+  links: {
+    demo: "https://quanteonlabs.vercel.app/",
+    github: "https://github.com/xylium117/quanteon"
   }
+}
 ];
